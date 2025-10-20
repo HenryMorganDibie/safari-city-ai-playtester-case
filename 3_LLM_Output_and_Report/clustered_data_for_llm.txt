@@ -1,0 +1,13 @@
+--- CLUSTERED LEVEL DIFFICULTY DATA ---
+
+The clustering analysis identified the following levels as the 'Struggle Zone'.
+These levels have the highest combined Fail Rate and Average Attempts, indicating major player friction (potential churn).
+
+**LEVELS REQUIRING IMMEDIATE BALANCING TWEAKS:**
+
+Level L4:
+  - Fail Rate: 75.0%
+  - Avg Attempts: 4.2
+  - Context: 510s Avg Session Time (High engagement but failure)
+
+--- END OF DATA ---
